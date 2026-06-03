@@ -1,0 +1,19 @@
+# PlatformIO
+.pio/
+.vscode/
+*.o
+*.elf
+*.bin
+*.hex
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Env
+.env
+*.local
